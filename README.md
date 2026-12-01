@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/](https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/)
 
-- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, TypeScript, React, MySQL, JavaScript**<!--ASK:END-->
+- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, TypeScript, React, JavaScript, Tailwind**<!--ASK:END-->
 
 - 📫 How to reach me **iqbalmdshahid147@gmail.com**
 
@@ -22,13 +22,13 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-11-29_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-01_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
 **Tech:** _TypeScript, JavaScript, Docker, GitHub Actions, Nginx, Redux, Next.js, React, Tailwind, AWS_
 
-**Worked on:** Production Planning · Settings · Order to Dispatch · Lead to Order · Checklist & Delegation · Doc Submanager
+**Worked on:** Production Planning · Order to Dispatch · Settings · Lead to Order · Checklist & Delegation · Doc Submanager
 
 - Building **Botivate OS**, a modular business-operations ERP, with **Next.js**, **React**, **Redux** and **Tailwind CSS**.
 - Developed the **Order-to-Dispatch** and **Production Planning** modules end to end.
@@ -40,33 +40,33 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-11-2
 
 **Tech:** _TypeScript, HTML, Docker, GitHub Actions, Nginx, Terraform, MySQL, AWS, Prisma, BullMQ, Express, Redis, PostgreSQL, Socket.IO, Node.js_
 
-**Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · MIS · Auth
+**Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · MIS · Lead to Order
 
 - Building the **REST API** behind Botivate OS with **Node.js**, **Express**, **Prisma** and **PostgreSQL**.
 - Developed **order-to-dispatch** and **production-planning** services: job cards, material returns and TAT tracking.
 - Built **lead-to-order sync** and role-based **permissions** across modules.
 - Added **inventory reorder alerts** and **WhatsApp** campaign triggers.
 
-### 🥉 🔒 **iqbalshaid/BusinessAnalyzer_Backend**
+### 🥉 🔒 **grolibinfo-ship-it/grolib-website**
 
-**Tech:** _Python, Docker, GitHub Actions, FastAPI, MySQL, LangGraph, LangChain, GHCR_
+**Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
 
-**Worked on:** API · Home · Session Detail · Workflow · Auth · Error Display
-
-- Built and deployed a **FastAPI** backend running a **LangGraph** pipeline that researches companies and generates structured briefing reports.
-- Streamed live progress to the UI with **SSE** and persisted session state across runs.
-- Containerized the service with **Docker** and multi-environment **Docker Compose** (local/dev/prod).
-- Set up **GitHub Actions** CI/CD: tests, Docker image build/push to **GHCR**, and deployment to **AWS EC2**.
-- Built the **React + TypeScript + Vite** frontend, served behind **Nginx**.
+**Worked on:** Data · Supabase · Service Detail · Contact · Home · Service
 
 ## 🚀 What I've Been Working On
+
+#### December 2026
+
+- 🔒 **botivate-os/frontend_botivate_os** · 3 commits
+- 🔒 **iqbalshaid/HSB_Poster** · 1 commits
+- 🔒 **grolibinfo-ship-it/grolib-website** · 1 commits
 
 #### November 2026
 
 - 🔒 **botivate-os/backend_botivate_os** · 22 commits
 - 🔒 **botivate-os/frontend_botivate_os** · 19 commits
+- 🔒 **grolibinfo-ship-it/grolib-website** · 10 commits
 - **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 7 commits
-- 🔒 **grolibinfo-ship-it/grolib-website** · 7 commits
 
 #### October 2026
 
@@ -75,20 +75,14 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-11-2
 - 🔒 **iqbalshaid/BusinessAnalyzer_Frontend** · 3 commits
 - 🔒 **iqbalshaid/BusinessAnalyzer_Backend** · 1 commits
 
-#### September 2026
-
-- 🔒 **iqbalshaid/BusinessAnalyzer_Backend** · 18 commits
-- 🔒 **botivate-os/frontend_botivate_os** · 4 commits
-- 🔒 **botivate-os/backend_botivate_os** · 3 commits
-
 <!--PROJECTS:END-->
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=ts,react,mysql,js,tailwind,redux,nextjs,html,prisma,express,redis,postgres,nodejs,py,fastapi,vite&perline=12" alt="TypeScript, React, MySQL, JavaScript, Tailwind, Redux, Next.js, HTML, Prisma, Express, Redis, PostgreSQL, Node.js, Python, FastAPI, Vite" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=ts,react,js,tailwind,redux,nextjs,mysql,html,prisma,express,redis,postgres,nodejs,vite,css,supabase&perline=12" alt="TypeScript, React, JavaScript, Tailwind, Redux, Next.js, MySQL, HTML, Prisma, Express, Redis, PostgreSQL, Node.js, Vite, CSS, Supabase" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,aws,terraform,vercel&perline=12" alt="Docker, GitHub Actions, Nginx, AWS, Terraform, Vercel" /><br/>
+<img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,terraform,vercel&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Terraform, Vercel" /><br/>
 <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GHCR" />
 </p>
 
