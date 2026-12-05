@@ -22,7 +22,7 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-04_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-05_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
@@ -51,17 +51,17 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 **Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
 
-**Worked on:** Store · Inventory · Data · Orders · Stages · Profile
+**Worked on:** Store · Data · Inventory · Orders · Master Pages · Stages
 
 ## 🚀 What I've Been Working On
 
 #### December 2026
 
-- 🔒 **iqbalshaid/HSB_Poster** · 12 commits
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 10 commits
-- 🔒 **botivate-os/frontend_botivate_os** · 9 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 15 commits
+- 🔒 **iqbalshaid/HSB_Poster** · 13 commits
+- 🔒 **botivate-os/frontend_botivate_os** · 13 commits
+- 🔒 **botivate-os/backend_botivate_os** · 4 commits
 - 🔒 **grolibinfo-ship-it/grolib-website** · 3 commits
-- 🔒 **botivate-os/backend_botivate_os** · 2 commits
 
 #### November 2026
 
