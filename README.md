@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/](https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/)
 
-- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, TypeScript, JavaScript, React, Tailwind**<!--ASK:END-->
+- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, TypeScript, React, Tailwind**<!--ASK:END-->
 
 - 📫 How to reach me **iqbalmdshahid147@gmail.com**
 
@@ -22,7 +22,7 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-05_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-07_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
@@ -38,7 +38,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 ### 🥈 🔒 **botivate-os/backend_botivate_os**
 
-**Tech:** _TypeScript, HTML, Docker, GitHub Actions, Nginx, Terraform, MySQL, AWS, Prisma, BullMQ, Express, Redis, PostgreSQL, Socket.IO, Node.js_
+**Tech:** _TypeScript, Docker, GitHub Actions, Nginx, Terraform, MySQL, AWS, Prisma, BullMQ, Express, Redis, PostgreSQL, Socket.IO, Node.js_
 
 **Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · MIS · Lead to Order
 
@@ -57,8 +57,8 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 15 commits
-- 🔒 **iqbalshaid/HSB_Poster** · 13 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 18 commits
+- 🔒 **iqbalshaid/HSB_Poster** · 16 commits
 - 🔒 **botivate-os/frontend_botivate_os** · 13 commits
 - 🔒 **botivate-os/backend_botivate_os** · 4 commits
 - 🔒 **grolibinfo-ship-it/grolib-website** · 3 commits
@@ -81,7 +81,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,redux,nextjs,mysql,html,prisma,express,redis,postgres,nodejs,vite,css,supabase&perline=12" alt="TypeScript, JavaScript, React, Tailwind, Redux, Next.js, MySQL, HTML, Prisma, Express, Redis, PostgreSQL, Node.js, Vite, CSS, Supabase" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,ts,react,tailwind,redux,nextjs,mysql,prisma,express,redis,postgres,nodejs,vite,css,supabase,bash&perline=12" alt="JavaScript, TypeScript, React, Tailwind, Redux, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Vite, CSS, Supabase, Bash" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
 <img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,terraform,vercel&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Terraform, Vercel" /><br/>
