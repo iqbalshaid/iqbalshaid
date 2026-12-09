@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/](https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/)
 
-- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, TypeScript, React, Tailwind**<!--ASK:END-->
+- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, React, TypeScript, Tailwind**<!--ASK:END-->
 
 - 📫 How to reach me **iqbalmdshahid147@gmail.com**
 
@@ -22,7 +22,7 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-07_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-09_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
@@ -51,13 +51,13 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 **Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
 
-**Worked on:** Store · Data · Inventory · Orders · Master Pages · Stages
+**Worked on:** Orders · Master Pages · Store · Data · Inventory · Supabase
 
 ## 🚀 What I've Been Working On
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 18 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 39 commits
 - 🔒 **iqbalshaid/HSB_Poster** · 16 commits
 - 🔒 **botivate-os/frontend_botivate_os** · 13 commits
 - 🔒 **botivate-os/backend_botivate_os** · 4 commits
@@ -81,10 +81,10 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=js,ts,react,tailwind,redux,nextjs,mysql,prisma,express,redis,postgres,nodejs,vite,css,supabase,bash&perline=12" alt="JavaScript, TypeScript, React, Tailwind, Redux, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Vite, CSS, Supabase, Bash" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,tailwind,vite,redux,nextjs,css,supabase,mysql,prisma,express,redis,postgres,nodejs,bash&perline=12" alt="JavaScript, React, TypeScript, Tailwind, Vite, Redux, Next.js, CSS, Supabase, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Bash" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
-<img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,terraform,vercel&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Terraform, Vercel" /><br/>
+<img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,vercel,terraform&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Vercel, Terraform" /><br/>
 <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GHCR" />
 </p>
 
