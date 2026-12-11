@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/](https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/)
 
-- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, React, TypeScript, Tailwind**<!--ASK:END-->
+- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, React, TypeScript, Vite**<!--ASK:END-->
 
 - 📫 How to reach me **iqbalmdshahid147@gmail.com**
 
@@ -22,13 +22,13 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-09_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-11_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
 **Tech:** _TypeScript, JavaScript, Docker, GitHub Actions, Nginx, Redux, Next.js, React, Tailwind, AWS_
 
-**Worked on:** Production Planning · Order to Dispatch · Settings · Lead to Order · Checklist & Delegation · Doc Submanager
+**Worked on:** Production Planning · Order to Dispatch · Settings · Lead to Order · Inventory System · Purchase
 
 - Building **Botivate OS**, a modular business-operations ERP, with **Next.js**, **React**, **Redux** and **Tailwind CSS**.
 - Developed the **Order-to-Dispatch** and **Production Planning** modules end to end.
@@ -36,32 +36,33 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 - Added **Inventory**, **SCOT reporting** and **Checklist & Delegation** workflows.
 - Implemented role-based **settings, designations and permissions** screens.
 
-### 🥈 🔒 **botivate-os/backend_botivate_os**
+### 🥈 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
+
+**Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
+
+**Worked on:** Orders · Supabase · Data · Inventory · Master Pages · Store
+
+### 🥉 🔒 **botivate-os/backend_botivate_os**
 
 **Tech:** _TypeScript, Docker, GitHub Actions, Nginx, Terraform, MySQL, AWS, Prisma, BullMQ, Express, Redis, PostgreSQL, Socket.IO, Node.js_
 
-**Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · MIS · Lead to Order
+**Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · Inventory · MIS
 
 - Building the **REST API** behind Botivate OS with **Node.js**, **Express**, **Prisma** and **PostgreSQL**.
 - Developed **order-to-dispatch** and **production-planning** services: job cards, material returns and TAT tracking.
 - Built **lead-to-order sync** and role-based **permissions** across modules.
 - Added **inventory reorder alerts** and **WhatsApp** campaign triggers.
 
-### 🥉 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
-
-**Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
-
-**Worked on:** Orders · Master Pages · Store · Data · Inventory · Supabase
-
 ## 🚀 What I've Been Working On
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 39 commits
-- 🔒 **iqbalshaid/HSB_Poster** · 16 commits
-- 🔒 **botivate-os/frontend_botivate_os** · 13 commits
-- 🔒 **botivate-os/backend_botivate_os** · 4 commits
-- 🔒 **grolibinfo-ship-it/grolib-website** · 3 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 50 commits
+- 🔒 **iqbalshaid/HSB_Poster** · 18 commits
+- 🔒 **botivate-os/frontend_botivate_os** · 15 commits
+- 🔒 **botivate-os/backend_botivate_os** · 6 commits
+- 🔒 **grolibinfo-ship-it/grolib-website** · 4 commits
+- 🔒 **irfanchoice/Smart-POS** · 1 commits
 
 #### November 2026
 
@@ -81,7 +82,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-0
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,tailwind,vite,redux,nextjs,css,supabase,mysql,prisma,express,redis,postgres,nodejs,bash&perline=12" alt="JavaScript, React, TypeScript, Tailwind, Vite, Redux, Next.js, CSS, Supabase, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Bash" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,vite,css,supabase,tailwind,redux,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, TypeScript, Vite, CSS, Supabase, Tailwind, Redux, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
 <img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,vercel,terraform&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Vercel, Terraform" /><br/>
