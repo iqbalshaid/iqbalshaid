@@ -22,7 +22,7 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-13_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-15_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
@@ -58,11 +58,12 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 #### December 2026
 
 - **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 51 commits
-- 🔒 **botivate-os/frontend_botivate_os** · 19 commits
+- 🔒 **irfanchoice/Smart-POS** · 24 commits
+- 🔒 **botivate-os/frontend_botivate_os** · 21 commits
 - 🔒 **iqbalshaid/HSB_Poster** · 18 commits
 - 🔒 **botivate-os/backend_botivate_os** · 8 commits
+- **[iqbalshaid/smart-pos](https://github.com/iqbalshaid/smart-pos)** · 5 commits
 - 🔒 **grolibinfo-ship-it/grolib-website** · 4 commits
-- 🔒 **irfanchoice/Smart-POS** · 1 commits
 
 #### November 2026
 
@@ -82,7 +83,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,vite,css,supabase,tailwind,redux,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, TypeScript, Vite, CSS, Supabase, Tailwind, Redux, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,vite,css,redux,supabase,tailwind,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, TypeScript, Vite, CSS, Redux, Supabase, Tailwind, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
 <img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,vercel,terraform&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Vercel, Terraform" /><br/>
