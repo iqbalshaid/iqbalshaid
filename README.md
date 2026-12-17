@@ -22,7 +22,7 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-15_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-17_
 
 ### 🥇 🔒 **botivate-os/frontend_botivate_os**
 
@@ -40,7 +40,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 **Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
 
-**Worked on:** Orders · Supabase · Data · Inventory · Master Pages · Stages
+**Worked on:** Orders · Supabase · Stages · Data · Inventory · Master Pages
 
 ### 🥉 🔒 **botivate-os/backend_botivate_os**
 
@@ -57,12 +57,12 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 51 commits
-- 🔒 **irfanchoice/Smart-POS** · 24 commits
-- 🔒 **botivate-os/frontend_botivate_os** · 21 commits
-- 🔒 **iqbalshaid/HSB_Poster** · 18 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 61 commits
+- 🔒 **irfanchoice/Smart-POS** · 31 commits
+- 🔒 **botivate-os/frontend_botivate_os** · 23 commits
+- 🔒 **iqbalshaid/HSB_Poster** · 19 commits
+- **[iqbalshaid/smart-pos](https://github.com/iqbalshaid/smart-pos)** · 9 commits
 - 🔒 **botivate-os/backend_botivate_os** · 8 commits
-- **[iqbalshaid/smart-pos](https://github.com/iqbalshaid/smart-pos)** · 5 commits
 - 🔒 **grolibinfo-ship-it/grolib-website** · 4 commits
 
 #### November 2026
@@ -86,7 +86,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 <p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,vite,css,redux,supabase,tailwind,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, TypeScript, Vite, CSS, Redux, Supabase, Tailwind, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
-<img src="https://skillicons.dev/icons?i=githubactions,docker,nginx,aws,vercel,terraform&perline=12" alt="GitHub Actions, Docker, Nginx, AWS, Vercel, Terraform" /><br/>
+<img src="https://skillicons.dev/icons?i=githubactions,vercel,docker,nginx,aws,terraform&perline=12" alt="GitHub Actions, Vercel, Docker, Nginx, AWS, Terraform" /><br/>
 <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GHCR" />
 </p>
 
