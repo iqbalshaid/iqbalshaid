@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/](https://www.linkedin.com/in/md-shahid-iqbal-91b03b240/)
 
-- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, React, TypeScript, Vite**<!--ASK:END-->
+- 💬 Ask me about <!--ASK:START-->**AI / LLM Apps, Monitoring & Observability, DevOps & CI/CD, JavaScript, React, Vite, CSS**<!--ASK:END-->
 
 - 📫 How to reach me **iqbalmdshahid147@gmail.com**
 
@@ -22,9 +22,15 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-17_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-19_
 
-### 🥇 🔒 **botivate-os/frontend_botivate_os**
+### 🥇 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
+
+**Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
+
+**Worked on:** Orders · Supabase · Stages · Data · Inventory · Master Pages
+
+### 🥈 🔒 **botivate-os/frontend_botivate_os**
 
 **Tech:** _TypeScript, JavaScript, Docker, GitHub Actions, Nginx, Redux, Next.js, React, Tailwind, AWS_
 
@@ -35,12 +41,6 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 - Built **Lead-to-Order** flows: enquiries, quotations, call tracking and a sales dashboard.
 - Added **Inventory**, **SCOT reporting** and **Checklist & Delegation** workflows.
 - Implemented role-based **settings, designations and permissions** screens.
-
-### 🥈 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
-
-**Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
-
-**Worked on:** Orders · Supabase · Stages · Data · Inventory · Master Pages
 
 ### 🥉 🔒 **botivate-os/backend_botivate_os**
 
@@ -57,8 +57,8 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 61 commits
-- 🔒 **irfanchoice/Smart-POS** · 31 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 65 commits
+- 🔒 **irfanchoice/Smart-POS** · 33 commits
 - 🔒 **botivate-os/frontend_botivate_os** · 23 commits
 - 🔒 **iqbalshaid/HSB_Poster** · 19 commits
 - **[iqbalshaid/smart-pos](https://github.com/iqbalshaid/smart-pos)** · 9 commits
@@ -83,7 +83,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=js,react,ts,vite,css,redux,supabase,tailwind,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, TypeScript, Vite, CSS, Redux, Supabase, Tailwind, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,react,vite,css,ts,redux,supabase,tailwind,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, Vite, CSS, TypeScript, Redux, Supabase, Tailwind, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
 <img src="https://skillicons.dev/icons?i=githubactions,vercel,docker,nginx,aws,terraform&perline=12" alt="GitHub Actions, Vercel, Docker, Nginx, AWS, Terraform" /><br/>
