@@ -22,13 +22,13 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-19_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-21_
 
 ### 🥇 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
 
 **Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
 
-**Worked on:** Orders · Supabase · Stages · Data · Inventory · Master Pages
+**Worked on:** Orders · Stages · Supabase · Inventory · Data · Master Pages
 
 ### 🥈 🔒 **botivate-os/frontend_botivate_os**
 
@@ -46,7 +46,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 **Tech:** _TypeScript, Docker, GitHub Actions, Nginx, Terraform, MySQL, AWS, Prisma, BullMQ, Express, Redis, PostgreSQL, Socket.IO, Node.js_
 
-**Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · Inventory · MIS
+**Worked on:** Production Planning · Order to Dispatch · Permissions · Process Control · WhatsApp · Inventory
 
 - Building the **REST API** behind Botivate OS with **Node.js**, **Express**, **Prisma** and **PostgreSQL**.
 - Developed **order-to-dispatch** and **production-planning** services: job cards, material returns and TAT tracking.
@@ -57,12 +57,12 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-1
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 65 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 76 commits
 - 🔒 **irfanchoice/Smart-POS** · 33 commits
-- 🔒 **botivate-os/frontend_botivate_os** · 23 commits
+- 🔒 **botivate-os/frontend_botivate_os** · 25 commits
 - 🔒 **iqbalshaid/HSB_Poster** · 19 commits
+- 🔒 **botivate-os/backend_botivate_os** · 10 commits
 - **[iqbalshaid/smart-pos](https://github.com/iqbalshaid/smart-pos)** · 9 commits
-- 🔒 **botivate-os/backend_botivate_os** · 8 commits
 - 🔒 **grolibinfo-ship-it/grolib-website** · 4 commits
 
 #### November 2026
