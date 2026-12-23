@@ -22,13 +22,13 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-21_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-23_
 
 ### 🥇 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
 
 **Tech:** _JavaScript, CSS, Vercel, Supabase, React, Vite_
 
-**Worked on:** Orders · Stages · Supabase · Inventory · Data · Master Pages
+**Worked on:** Stages · Orders · Supabase · Inventory · Data · Store
 
 ### 🥈 🔒 **botivate-os/frontend_botivate_os**
 
@@ -57,7 +57,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-2
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 76 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 91 commits
 - 🔒 **irfanchoice/Smart-POS** · 33 commits
 - 🔒 **botivate-os/frontend_botivate_os** · 25 commits
 - 🔒 **iqbalshaid/HSB_Poster** · 19 commits
