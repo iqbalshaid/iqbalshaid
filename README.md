@@ -22,7 +22,7 @@
 <!--PROJECTS:START-->
 ## 🏆 Top Projects
 
-_Where I've committed the most in the last 3 months · auto-updated on 2026-12-23_
+_Where I've committed the most in the last 3 months · auto-updated on 2026-12-25_
 
 ### 🥇 **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)**
 
@@ -57,7 +57,7 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-2
 
 #### December 2026
 
-- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 91 commits
+- **[iqbalshaid/Pawan_dami](https://github.com/iqbalshaid/Pawan_dami)** · 95 commits
 - 🔒 **irfanchoice/Smart-POS** · 33 commits
 - 🔒 **botivate-os/frontend_botivate_os** · 25 commits
 - 🔒 **iqbalshaid/HSB_Poster** · 19 commits
@@ -83,10 +83,10 @@ _Where I've committed the most in the last 3 months · auto-updated on 2026-12-2
 
 <!--TOOLS:START-->
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=js,react,vite,css,ts,redux,supabase,tailwind,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, Vite, CSS, TypeScript, Redux, Supabase, Tailwind, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,react,vite,css,ts,supabase,redux,tailwind,nextjs,mysql,prisma,express,redis,postgres,nodejs,py&perline=12" alt="JavaScript, React, Vite, CSS, TypeScript, Supabase, Redux, Tailwind, Next.js, MySQL, Prisma, Express, Redis, PostgreSQL, Node.js, Python" /></p>
 
 <p align="left"><b>DevOps &amp; Cloud:</b><br/>
-<img src="https://skillicons.dev/icons?i=githubactions,vercel,docker,nginx,aws,terraform&perline=12" alt="GitHub Actions, Vercel, Docker, Nginx, AWS, Terraform" /><br/>
+<img src="https://skillicons.dev/icons?i=vercel,githubactions,docker,nginx,aws,terraform&perline=12" alt="Vercel, GitHub Actions, Docker, Nginx, AWS, Terraform" /><br/>
 <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GHCR" />
 </p>
 
